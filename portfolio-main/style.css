@@ -1,6 +1,6 @@
-@import url("https://raw.githubusercontent.com/jhambelmonte80-beep/myportfolio/95629e7a3c95e9fd26b0c5680a60ecd4e85af4bb/portfolio-main/style.css");
+@import url("https://cdn.jsdelivr.net/gh/jhambelmonte80-beep/myportfolio@95629e7a3c95e9fd26b0c5680a60ecd4e85af4bb/portfolio-main/style.css");
 
-/* Hero certification badge: consolidate the credential beneath the name. */
+/* Single responsive credential badge in the hero; original portfolio styles above are preserved. */
 .hero-name-row {
     display: flex;
     flex-direction: column;
@@ -58,26 +58,6 @@
     font-size: 12px;
     font-weight: 800;
     line-height: 1;
-}
-
-/* The single credential belongs beside the name, not around the portrait. */
-.cert-badge > span:not(.cert-badge-icon) {
-    display: contents;
-}
-
-.cert-badge small {
-    order: 1;
-    display: inline;
-    color: inherit;
-    font-size: inherit;
-    font-weight: inherit;
-}
-
-.cert-badge strong {
-    order: 2;
-    color: inherit;
-    font-size: inherit;
-    font-weight: inherit;
 }
 
 .photo-cert-badge {
